@@ -1,0 +1,12 @@
+- [[Home]]
+- General
+ - [[Contributing]]
+ - [[Required Software]]
+ - [[Code Flow to Open Edition]]
+- Status
+ - [[F# 4.0 Status]]
+- Development
+ - [[Build Quickstart]]
+ - [[Test Quickstart]]
+ - [[Running and Debugging IDE Code]]
+ - [[Dev Guide - FSharp.Core]]
