@@ -1,30 +1,37 @@
-![](http://i.imgur.com/MNSlIOx.jpg)
 #Visual F# Tools March 2015 Bug bash
 
 ***
 Open source contributors such as yourself have worked with us over the last 10 months to fix bugs, design and implement new language features, add extra library routines and additional IDE experiences.  
 
-Work with us once more to make sure that everyone who tries out our product (yours and mine) is impressed with how reliable and bug free it is.  To do that we need to make the effort to find as many bugs as we can so that we can then try to fix them.  To make it a little more fun, and to give you an extra incentive and to get your competitive juices flowing we are offering an F# contributors Mug Cup<'t> to the top three bug finders amongst you.  Join us and win a Cup<'t>
+Work with us once more to make sure that everyone who tries out our product (yours and mine) is impressed with how reliable and bug free it is.  To do that we need to make the effort to find as many bugs as we can so that we can then try to fix them before it is distributed widely.  To make it a little more fun, and to give you an extra incentive and to get your competitive juices flowing we are offering an F# contributors mug Cup<'t> to the top three bug finders amongst you.  Join us and win a Cup<'t>
+
+![](http://i.imgur.com/MNSlIOx.jpg)
 
 The rules are pretty simple:
 *  Bugs must be reproducible on [Visual Studio 2015 CTP 6](http://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs)
-*  No duplicate bugs if the bug has already been filed by someone else their's counts.
-*  Feel free to make product and Feature suggestions, but they don't count towards the Cup.  Except for naming and argument placement issues on newly added APIs
+*  No duplicate bugs.  The first report of a bug is the one that counts.
+*  Feel free to make product and Feature suggestions, but they don't count towards the Cup.  Except for naming and argument placement issues on newly added APIs which do
 *  To count the Issues must be reported on the [Visual F# Tools Issues page](https://github.com/Microsoft/visualfsharp/issues) from 2/28/2015 until 3/15/2015 
 *  The bug must have reliable repro steps that any member of the community can use to verify the bug and it's fix
+*  Granting of the red bug tag is at the discretion of the Visual F# Team.
+*  Remember this is supposed to be fun, so have a good time.  There will be other ways to get an F# contributor's mug in the future.
 
 ***
+
 ## Bug Reporting
-A satisfactory bug report will contain
+Report bugs on the  [Visual F# Tools Issues page](https://github.com/Microsoft/visualfsharp/issues).  A satisfactory bug report will contain
 * A description of the problem, including any source code, screenshots, it may include zipped solutions if appropriate
 * A clear expected outcome
 * A detailed and clear repro
 * Ideally it will also contain any suspicions, suggestions or investigations you have done pertinent to the bug report.
+* If you would like please include your twitter handle so that we can use twitter to let folks know about your great bug report, and create interest.
+
 ***
+
 ##Testing Ideas
 __Compatibility / VS Side by Side and Project round tripping with VS2012 & VS 2013__
 
-> _There are often easy to find bugs due to the complexity of getting SxS and Round tripping working correctly.  These scenarios are very important for to ensure that developers are comfortable installing and using the latest versions of F#_
+> _These are often easy to find bugs due to the complexity of getting SxS and Round tripping working correctly.  These scenarios are very important and ensure that developers are comfortable installing and using the latest versions of F#_
 
 * Load your existing F# 3.0 and 3.1 projects 
   * Do they build correctly with F# 4.0?
@@ -49,8 +56,8 @@ __Project and Item Templates__
 * Build projects using the portable libraries templates
   * Can the portable libraries be referenced from C# and VB projects for the appropriate platforms?
 
-__Language changes and FSharp.Core improvements__
-> _There are a number of new language features and library improvements [here](https://github.com/Microsoft/visualfsharp/wiki/F%23-4.0-Status)_
+__Language changes, FSI improvements and FSharp.Core improvements__
+> _There are a number of new language features and library improvements [details here](https://github.com/Microsoft/visualfsharp/wiki/F%23-4.0-Status)_
 
 * Try out the new features in libraries and programs
   * Do they work correctly?
