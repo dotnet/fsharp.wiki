@@ -1,13 +1,27 @@
-#Visual F# Tools March Bug bash> ![](http://i.imgur.com/MNSlIOx.jpg)
-
-
-We are having a bug bash and you can win an F# contributors mug Cup<'t>.
-[Install VS 2015 CTP 6](http://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs), find bugs, report them on the [Visual F# Tools Issues page](https://github.com/Microsoft/visualfsharp/issues)
-***
-
+![](http://i.imgur.com/MNSlIOx.jpg)
+#Visual F# Tools March 2015 Bug bash
 
 ***
-##Testing Ideas:
+Open source contributors such as yourself have worked with us over the last 10 months to fix bugs, design and implement new language features, add extra library routines and additional IDE experiences.  
+
+Work with us once more to make sure that everyone who tries out our product (yours and mine) is impressed with how reliable and bug free it is.  To do that we need to make the effort to find as many bugs as we can so that we can then try to fix them.  To make it a little more fun, and to give you an extra incentive and to get your competitive juices flowing we are offering an F# contributors Mug Cup<'t> to the top three bug finders amongst you.  Join us and win a Cup<'t>
+
+The rules are pretty simple:
+*  Bugs must be reproducible on [Visual Studio 2015 CTP 6](http://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs)
+*  No duplicate bugs if the bug has already been filed by someone else their's counts.
+*  Feel free to make product and Feature suggestions, but they don't count towards the Cup.  Except for naming and argument placement issues on newly added APIs
+*  To count the Issues must be reported on the [Visual F# Tools Issues page](https://github.com/Microsoft/visualfsharp/issues) from 2/28/2015 until 3/15/2015 
+*  The bug must have reliable repro steps that any member of the community can use to verify the bug and it's fix
+
+***
+## Bug Reporting
+A satisfactory bug report will contain
+* A description of the problem, including any source code, screenshots, it may include zipped solutions if appropriate
+* A clear expected outcome
+* A detailed and clear repro
+* Ideally it will also contain any suspicions, suggestions or investigations you have done pertinent to the bug report.
+***
+##Testing Ideas
 __Compatibility / VS Side by Side and Project round tripping with VS2012 & VS 2013__
 
 > _There are often easy to find bugs due to the complexity of getting SxS and Round tripping working correctly.  These scenarios are very important for to ensure that developers are comfortable installing and using the latest versions of F#_
@@ -68,7 +82,5 @@ __Web Programming MVC 5__
 __And anything and everything else that you can come up with__
 *  All product bugs related to Visual F# count 
 *  You can add C#, VB and Roslyn Issues you discover [here](https://github.com/dotnet/roslyn/issues)
-
-![Cup<'t>](http://s5.postimg.org/j91yuyqk7/WP_20150212_001.jpg)
-
+*  I've always found a good source of bugs is re-checking ones that have already been fixed.  And slight variations on already fixed bugs.  So check out our fixed bugs list for ideas.
 
