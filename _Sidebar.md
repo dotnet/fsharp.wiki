@@ -5,6 +5,7 @@
  - [[Code Flow to Open Edition]]
 - Status
  - [[F# 4.0 Status]]
+ - [[Have a Cup 't Visual F# Tools March Bugbash]]
 - Development
  - [[Build Quickstart]]
  - [[Test Quickstart]]
