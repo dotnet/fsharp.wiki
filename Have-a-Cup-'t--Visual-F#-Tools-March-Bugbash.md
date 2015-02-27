@@ -2,7 +2,9 @@
 
 Open source contributors such as yourself have worked with us over the last 10 months to fix bugs, design and implement new language features, add extra library routines, and enable additional IDE experiences.  
 
-Work with us once more to make sure that everyone who tries out our product is impressed with how reliable and bug-free it is.  To do that, we need to make an effort to find as many bugs as we can so that we can then try to fix them before it is distributed widely.  To make it a little more fun, and to give you an extra incentive and to get your competitive juices flowing, we are offering an F# `Cup<'t>` mug to the top three bug finders amongst you.  Join us and win a `Cup<'t>`!
+Work with us once more to make sure that everyone who tries out our product is impressed with how reliable and bug-free it is.  To do that, we need to make an effort to find as many bugs as we can so that we can then try to fix them before it is distributed widely.
+
+__To make it a little more fun, and to give you an extra incentive and to get your competitive juices flowing, we are offering an F# `Cup<'t>` mug to the top three bug finders amongst you.  Join us and win a Cup<'t>__
 
 ![](http://i.imgur.com/MNSlIOx.jpg)
 
