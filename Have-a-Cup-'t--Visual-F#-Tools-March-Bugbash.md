@@ -12,7 +12,7 @@ The rules are pretty simple:
 *  Bugs must be reproducible on [Visual Studio 2015 CTP 6](http://www.visualstudio.com/downloads/visual-studio-2015-ctp-vs)
 *  Winners are chosen based on post-triage bug counts - duplicates bugs and issues deemed "by design" will not count toward the competition. Granting of the red "bug" tag is at the discretion of the Visual F# Team.
 *  Suggestions and feature requests are always welcome, but they don't count toward this bugbash unless they represent a design bug in a new Visual F# 4.0 feature (e.g. naming and argument placement issues on newly added collections APIs).
-*  Issues must be reported on the Visual F# Tools [issues page](https://github.com/Microsoft/visualfsharp/issues) from 2/28/2015 until 3/15/2015.
+*  Issues must be reported on the Visual F# Tools [issues page](https://github.com/Microsoft/visualfsharp/issues) from 2/27/2015 until 3/15/2015.
 *  The bug must have reliable repro steps that any member of the community can use to verify the bug and its fix.
 *  Remember, this is supposed to be fun, so have a good time!  There will be other ways to get an F# contributor's mug in the future.
 
