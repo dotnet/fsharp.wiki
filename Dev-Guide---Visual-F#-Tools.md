@@ -1,9 +1,9 @@
-Development Guide for Visual FSharp Tools
+Development Guide for Visual F# Tools
 =========================================
 
-The solution `vsintegration\src\Deployment.sln` contains the source of the Visual FSharp Tools extension
+The solution `vsintegration\src\Deployment.sln` contains the source of the Visual F# Tools extension
 
-Some good reference implementation of the project system, using same shared c# codebase of visualfsharp:
+Some good reference implementations of VS project systems, using the same base codebase as Visual F#:
 
 - https://github.com/tunnelvisionlabs/MPFProj10
 - http://pytools.codeplex.com/ in the directory `Common/Product/SharedProject/`
@@ -15,16 +15,16 @@ A list of features/hints useful to write/debug/test a VS extension
 
 ### Experimental Instance of Visual Studio
 
-To safeguard your Visual Studio development environment, the Visual Studio SDK can provides 
+To safeguard your Visual Studio development environment, the Visual Studio SDK can provide an 
 alternative Visual Studio instance that you can use to experiment. 
-You can start Visual Studio by using the experimental instance with
+You can start Visual Studio under an experimental instance with
 
     devenv.exe" /RootSuffix MyExp
 
 In this case, `MyExp` identifies a location with a particular suffix, for example `12.0MyExp` 
-rather than `12.0`
+rather than `12.0`.
 
-This feature is used when Start Debugging of Deployment.sln
+This feature is used in Visual F# when you deploy private tooling builds using "Start Debugging" from Deployment.sln.
 
 #### Reset the instance
 
@@ -43,12 +43,12 @@ set the registry key
     [HKEY_CURRENT_USER\Software\Microsoft\VisualStudio\12.0\General] 
     "U2DCheckVerbosity"=dword:00000001 
 
-In the Output window (Build pane) VS will display diagnostic information about why it chose to rebuild a given project
+In the Output window (build pane) VS will display diagnostic information about why it chose to rebuild a given project
 
 [more info on msdn](http://blogs.msdn.com/b/kirillosenkov/archive/2014/08/04/how-to-investigate-rebuilding-in-visual-studio-when-nothing-has-changed.aspx)
 
 ### The Activity Log
 
-Use for troubleshooting of an existing visual studio version (or experimental) enabled with `/log` devenv command line argument
+Use for troubleshooting of an existing Visual Studio version (or experimental) enabled with `/log` devenv command line argument
 
 [more info](http://blogs.msdn.com/b/visualstudio/archive/2010/02/24/troubleshooting-with-the-activity-log.aspx)

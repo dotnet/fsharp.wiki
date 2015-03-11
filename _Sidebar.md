@@ -11,4 +11,4 @@
  - [[Test Quickstart]]
  - [[Running and Debugging IDE Code]]
  - [[Dev Guide - FSharp.Core]]
- - [[Dev-Guide - VisualFSharpTools]]
+ - [[Dev-Guide - Visual F# Tools]]
