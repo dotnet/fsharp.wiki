@@ -5,11 +5,10 @@
  - [[Code Flow to Open Edition]]
 - Status
  - [[F# 4.0 Status]]
- - Bugbash
-   - [Bugbash](https://github.com/Microsoft/visualfsharp/wiki/Have-a-Cup-'t--Visual-F%23-Tools-March-Bugbash)
-   - [Bugbash Results](https://github.com/Microsoft/visualfsharp/wiki/Visual-F%23-BugBash-Results)
+ - [Bugbash](https://github.com/Microsoft/visualfsharp/wiki/Have-a-Cup-'t--Visual-F%23-Tools-March-Bugbash)
+   - [Results](https://github.com/Microsoft/visualfsharp/wiki/Visual-F%23-BugBash-Results)
  - Coreclr
-   - [https://github.com/Microsoft/visualfsharp/wiki/Add-support-for-the-coreclr-to-the-F%23-compiler-and-FSI](https://github.com/Microsoft/visualfsharp/wiki/Add-support-for-the-coreclr-to-the-F%23-compiler-and-FSI)
+   - [Main Issue](https://github.com/Microsoft/visualfsharp/wiki/Add-support-for-the-coreclr-to-the-F%23-compiler-and-FSI)
 - Development
  - [[Build Quickstart]]
  - [[Test Quickstart]]
