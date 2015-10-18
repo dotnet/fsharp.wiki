@@ -31,9 +31,6 @@ ___Things to do.___
 1. Port the Nunit tests to XUnit 2.0.  (XUnit is what Roslyn and .NetCore use).
 1. Make a Nuget LKG package based on the CoreCLR compiler.
 1. Make Visual Studio and Xamarin F# templates use Nuget version of FSharp.Core.
-1. Make a Nuget package for the coreclr version of the fsharp compiler.
-   + Supports 64 bit Windows/Linux/MAC.
-   + Supports 32 bit Windows/Linux/MAC.
 1. Make Visual Studio templates and a VSIX that build using the coreclr.
 1. Clean up Cambridge (fsharp) test suite, identify cross-platform issues (if any).
    + Refactor cross-platform issues out of suite, design a platform specific test strategy.
