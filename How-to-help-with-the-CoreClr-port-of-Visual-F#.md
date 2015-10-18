@@ -15,7 +15,7 @@ DNX is a packaging of the CoreCLR.  When Roslyn Compiler ships it too will be a 
 
 In order to ensure that the F# compiler is compatible with a specific build of DNX we need to have some test cases that verify that the F# compiler does the right thing W.R.T. DNX.
 
-__Things to do.__
+___Things to do.___
 
 1. Add Unix testing to CI (currently App Veyor)
   + __Note:__ Roslyn and NetFX and CoreCLR use Jenkins, the advantage to us of this is we have a lab of MACS wired up for Jenkins testing.
