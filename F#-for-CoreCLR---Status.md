@@ -11,7 +11,7 @@ Port FSLEX and FSYACC to CoreCLR                      | Build     | @NoOne      
 Make LKG into .Nuget Pkg use it in OSS Build          | Build     | @NoOne      |       |              | Not Started
 Update OSS all FSharp.Core builds to use project.json | Build     | @NoOne      |       |              | Not Started
 Use CoreCLR hosted msbuild                            | Build     | @NoOne      |       |              | Not Started
-Merge master to CoreCLR branch                        | SC        | [Kevin Ransom](https://github.com/KevinRansom) | [691](https://github.com/Microsoft/visualfsharp/issues/691) | | **Started**
+Merge master to CoreCLR branch                        | SC        | [Kevin Ransom](https://github.com/KevinRansom) | [701](https://github.com/Microsoft/visualfsharp/pull/701) |[701](https://github.com/Microsoft/visualfsharp/issues/691)| **Completed**
 Port NUnit based tests to XUnit 2.0                   | Testing   | [Patrick McDonald](https://github.com/PatrickMcDonald) | [690](https://github.com/Microsoft/visualfsharp/issues/690) |   | **Started**
 Migrate Templates to use .Nuget pkg of coreclr        | Tooling   | @NoOne      |       |              | Not Started
 Migrate fsharp Tests to XUnit 2.0 and CoreCLR         | Tests     | [Enrico Esada](https://github.com/enricosada) | [696](https://github.com/Microsoft/visualfsharp/issues/696) | [#90](https://github.com/Microsoft/visualfsharp/pull/90) | **Started**
