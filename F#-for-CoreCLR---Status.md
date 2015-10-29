@@ -4,7 +4,7 @@ To volunteer for a feature, start an issue or submit a PR, if you volunteer plea
 
 Feature                                               | Area      | Assigned To | Issue | Pull Request | Status
 ----------------------------------------------------- | --------- | ----------- | ----- | ------------ | ----- 
-Build Nuget Package for Cross Platfort F# Compiler    | Build     |  [Kevin Ransom](https://github.com/KevinRansom) | [697](https://github.com/Microsoft/visualfsharp/issues/698) |              | **Started**
+Build Nuget Package for Cross Platform F# Compiler    | Build     |  [Kevin Ransom](https://github.com/KevinRansom) | [697](https://github.com/Microsoft/visualfsharp/issues/698) |              | **Started**
 Add Unix testing to CI (currently App Veyor)          | CI        | @NoOne      |       |              | Not Started
 Add FSLEX and FSYACC to OSS build                     | Build     | @NoOne      |       |              | Not Started
 Port FSLEX and FSYACC to CoreCLR                      | Build     | @NoOne      |       |              | Not Started
