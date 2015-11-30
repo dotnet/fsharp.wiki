@@ -7,7 +7,6 @@
    - [[How to help with the CoreClr port of Visual F#]]
 - Status
  - [[F# 4.0 Status]]
- - [[F# 4.1 Status]]
  - [[F# for CoreCLR - Status]]
  - [Bugbash](https://github.com/Microsoft/visualfsharp/wiki/Have-a-Cup-'t--Visual-F%23-Tools-March-Bugbash)
    - [Results](https://github.com/Microsoft/visualfsharp/wiki/Visual-F%23-BugBash-Results)
