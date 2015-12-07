@@ -5,6 +5,7 @@
  - [[Code Flow to Open Edition]]
 - Contibute
    - [[How to help with the CoreClr port of Visual F#]]
+   - [[Code of conduct]]
 - Status
  - [[F# 4.0 Status]]
  - [[F# for CoreCLR - Status]]
