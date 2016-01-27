@@ -1,6 +1,6 @@
 #Code Flow to Open Edition
 
-The [F# Software Foundation](http://fsharp.org) sponsors [The F# Open Engineering Group](http://fsharp.github.io/), which has published the guide [Contributing to the F# Language and Compiler](http://fsharp.github.io/2014/06/18/fsharp-contributions.html). This guide provides details of how code flows from this repository through to other open source F# repos, and eventually to the Open Edition and cross-platform F# tools.
+The [F# Software Foundation](http://fsharp.org) sponsors [The F# Core Engineering Group](http://fsharp.github.io/), which has published the guide [Contributing to the F# Language and Compiler](http://fsharp.github.io/2014/06/18/fsharp-contributions.html). This guide provides details of how code flows from this repository through to other open source F# repos, and eventually to the Open Edition and cross-platform F# tools.
 
 Contributions to the Visual F# Tools flow as follows:
 
