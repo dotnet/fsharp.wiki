@@ -1,5 +1,7 @@
 This is the list of coreclr features to work on, please add an issue, to discuss ommissions or changes to this list.
 
+See [this issue](https://github.com/Microsoft/visualfsharp/issues/649) for some notes about trying out the ``coreclr`` branch.
+
 To volunteer for a feature, start an issue or submit a PR, if you volunteer please keep in touch, or let us know if you will be unable to complete it.
 
 Feature                                               | Area      | Assigned To | Issue | Pull Request | Status
