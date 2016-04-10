@@ -10,6 +10,12 @@ To get a CI build from AppVeyor:
 
 The ``Release.zip`` contains everything created in the ``Release`` directory by a build.
 
+### Using CI Builds of the F# Compiler
+
+On Windows or CoreCLR, you can use ``fsc.exe`` and ``fsi.exe`` directly from the ZIP.  
+
+If using Mono/Linux or Mono/OSX, please get the latest CI builds from http://github.com/fsharp/fsharp, the cross-platform packaging repository for Mono editions of F#.
+
 ### Installing CI Builds of the Visual F# IDE Tools
 
 To install the Visual F# IDE Tools from Release.zip, first run
