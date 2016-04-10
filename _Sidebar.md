@@ -3,6 +3,7 @@
  - [[Contributing]]
  - [[Required Software]]
  - [[Code Flow to Open Edition]]
+ - [[Using CI Builds]]
 - Contibute
    - [[How to help with the CoreClr port of Visual F#]]
    - [[Code of conduct]]
