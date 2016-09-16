@@ -14,7 +14,7 @@ Migrate fsharp Tests to XUnit 2.0 and CoreCLR         | Tests     | [Enrico Esad
 Migrate fsharpqa Tests to XUnit 2.0 and CoreCLR       | Tests     | [Enrico Esada](https://github.com/enricosada) | [697](https://github.com/Microsoft/visualfsharp/issues/697) |  | Not Started
 DotnetCLI                                             | Tooling   | [Enrico Esada](https://github.com/enricosada) | [697](https://github.com/Microsoft/visualfsharp/issues/697) |  | **Completed**
 Enable CoreCLR debugging of F#                        | Compiler  | [Kevin Ransom](https://github.com/KevinRansom)|       |              | Not Started
-Enable Strong name signing with FSC F#                | Compiler  | [Kevin Ransom](https://github.com/KevinRansom)|       |              | **Started**
+Enable Strong name signing with FSC F#                | Compiler  | [Kevin Ransom](https://github.com/KevinRansom)|       |              | **Completed**
 FSI on CoreCLR                                        | FSI       | [Kevin Ransom](https://github.com/KevinRansom)|       |              | **Completed**
 Add Unix testing to CI (currently App Veyor)          | CI        | @NoOne      |       |              | Not Started
 Add FSLEX and FSYACC to OSS build and Port FSLEX and FSYACC to CoreCLR| Build     | @NoOne      |       |              | Not Started
