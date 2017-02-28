@@ -36,13 +36,18 @@ If using Mono/Linux or Mono/OSX, please get the latest CI builds from [the cross
 
 ### Installing CI Builds of the Visual F# IDE Tools
 
-1. To install the Visual F# IDE Tools from Jenkins, first run [`sn.exe` (Strong Name Tool)](https://msdn.microsoft.com/en-us/library/k5b5tt23(v=vs.110).aspx) from 
+1. If you already have Visual F# vsix installed then run
+  ```
+  VSIXInstaller.exe /uninstall:VisualFSharp
+  ```
+
+2. To install the Visual F# IDE Tools from Jenkins, first run [`sn.exe` (Strong Name Tool)](https://msdn.microsoft.com/en-us/library/k5b5tt23(v=vs.110).aspx) from 
 the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/library/ms229859%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396) to turn off strong name checking on your machine:
   ```
   sn -Vr *,*
   ```
 
-2. Install the latest master VSIX: [VisualFSharpOpenSource.vsix](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/VisualFSharpOpenSource.vsix)
+3. Install the latest master VSIX: [VisualFSharpOpenSource.vsix](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/VisualFSharpOpenSource.vsix)
 
 **Note**: `sn.exe` can be ran from a standard command prompt at:
 ```
