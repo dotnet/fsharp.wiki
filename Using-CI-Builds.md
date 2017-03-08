@@ -49,6 +49,11 @@ the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/li
 
 3. Install the latest master VSIX: [VisualFSharpOpenSource.vsix](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/VisualFSharpOpenSource.vsix)
 
+To re-enable strong name checking on your machine:
+  ```
+  sn -Vu *,*
+  ```
+
 **Note**: `sn.exe` can be ran from a standard command prompt at:
 ```
 C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.6 Tools\
