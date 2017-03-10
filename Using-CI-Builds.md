@@ -49,6 +49,8 @@ the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/li
 
 3. Install the latest master VSIX: [VisualFSharpOpenSource.vsix](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/VisualFSharpOpenSource.vsix)
 
+4. Reinstall F# Language support via the Visual Studio Installer
+
 To re-enable strong name checking on your machine:
   ```
   sn -Vu *,*
