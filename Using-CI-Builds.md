@@ -36,12 +36,12 @@ If using Mono/Linux or Mono/OSX, please get the latest CI builds from [the cross
 
 ### Installing CI Builds of the Visual F# IDE Tools
 
-1. If you already have Visual F# vsix installed then run
+1. If you already have Visual F# vsix installed, uninstall F# Language support via the Visual Studio Installer. Then run
   ```
   VSIXInstaller.exe /uninstall:VisualFSharp
   ```
 
-2. To install the Visual F# IDE Tools from Jenkins, first run [`sn.exe` (Strong Name Tool)](https://msdn.microsoft.com/en-us/library/k5b5tt23(v=vs.110).aspx) from 
+2. Next run [`sn.exe` (Strong Name Tool)](https://msdn.microsoft.com/en-us/library/k5b5tt23(v=vs.110).aspx) from 
 the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/library/ms229859%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396) to turn off strong name checking on your machine:
   ```
   sn -Vr *,*
@@ -51,12 +51,14 @@ the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/li
 
 4. Reinstall F# Language support via the Visual Studio Installer
 
-To re-enable strong name checking on your machine:
+5. You will need to leave strong name checking disabled on your machine while using F# Tools in Visual Studio. When you exit Visual Studio you can re-enable strong name checking:
   ```
   sn -Vu *,*
   ```
 
-**Note**: `sn.exe` can be ran from a standard command prompt at:
+**Note**: Currently builds of the master VSIX are unsigned, hence you must disable strong name checking on your machine to install and use them. This will be unnecessary when signed builds become available.
+
+`sn.exe` can be ran from a standard command prompt at:
 ```
 C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.6 Tools\
 ```
