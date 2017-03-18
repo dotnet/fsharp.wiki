@@ -58,7 +58,7 @@ the [Visual Studio developer command prompt](https://msdn.microsoft.com/en-us/li
   sn -Vu *,*
   ```
 
-**Note**: Currently builds of the master VSIX are unsigned, hence you must disable strong name checking on your machine to install and use them. This is unnecessary if using the signed nightly releases (see top of this document).
+**Note**: Currently builds of the master VSIX are unsigned, hence you must disable strong name checking on your machine to install and use them. This is unnecessary if using the signed nightly releases (see [Using Nightly Releases of the Visual F# Tools](https://github.com/Microsoft/visualfsharp/wiki/Using-Nightly-Releases-of-the-Visual-F%23-Tools)).
 
 `sn.exe` can be ran from a standard command prompt at:
 ```
