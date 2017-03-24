@@ -1,14 +1,15 @@
 - [[Home]]
 - General
- - [[Contributing]]
- - [[Required Software]]
- - [[Code Flow to Open Edition]]
- - [[Using CI Builds]]
-- Contibute
+   - [[Contributing]]
+   - [[Required Software]]
+   - [[Code Flow to Open Edition]]
+   - [[Using CI Builds]]
+   - [[Using Nightly Releases of the Visual F# Tools]]
+- Contribute
    - [[Code of conduct]]
 - Development
- - [[Build Quickstart]]
- - [[Test Quickstart]]
- - [[Running and Debugging IDE Code]]
- - [[Dev Guide - FSharp.Core]]
- - [[Dev-Guide - Visual F# Tools]]
+   - [[Build Quickstart]]
+   - [[Test Quickstart]]
+   - [[Running and Debugging IDE Code]]
+   - [[Dev Guide - FSharp.Core]]
+   - [[Dev-Guide - Visual F# Tools]]
