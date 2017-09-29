@@ -19,7 +19,7 @@
   - portable7 build
   - portable78 build
 
-* Go to [CI Part 2 artifacts of the last successful build of the master branch](http://dotnet-ci.cloudapp.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part2_windows_nt/lastSuccessfulBuild/artifact/release/)  
+* Go to [CI Part 2 artifacts of the last successful build of the master branch](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part2_windows_nt/lastSuccessfulBuild/artifact/release/)  
   **Includes:**
   - coreclr build
   - net40 build
