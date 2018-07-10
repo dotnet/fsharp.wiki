@@ -1,0 +1,1 @@
+This was a duplicate of the official document. The Code of Conduct can be found in our repository root: https://github.com/Microsoft/visualfsharp/blob/master/CODE_OF_CONDUCT.md
