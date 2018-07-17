@@ -1,4 +1,4 @@
-#Visual F# Tools March 2015 Bug bash
+# Visual F# Tools March 2015 Bug bash
 
 Open source contributors such as yourself have worked with us over the last 10 months to fix bugs, design and implement new language features, add extra library routines, and enable additional IDE experiences.  
 
@@ -26,7 +26,7 @@ Any suspicions, suggestions, or investigations you have done pertinent to the bu
 
 If you would like, please include your Twitter handle so that we can use Twitter to let folks know about your great bug report, and create interest.
 
-##Testing Ideas
+## Testing Ideas
 __Compatibility / VS Side-by-Side / Project round-tripping with VS 2012 & VS 2013__
 
 > _These are often easy-to-find bugs due to the complexity of getting side-by-side and round-tripping working correctly.  These scenarios are very important and ensure that developers are comfortable installing and using the latest versions of Visual F#_
