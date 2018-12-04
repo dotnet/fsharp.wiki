@@ -1,6 +1,6 @@
 # Running and Debugging Visual F# IDE Code
 
-To run custom builds of the Visual F# IDE components, follow the steps below.  It is assumed that you have already built all components of the repo, as described in DEVGUIDE.md.
+To run custom builds of the Visual F# IDE components, follow the steps below.
 
 ### Debugging VFSI
 - Install Visual Studio SDK and F# language tools, .NET SDK 4.7.2 and .NET 4.6.1 as described in DEVGUIDE.md
