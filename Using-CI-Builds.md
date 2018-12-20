@@ -5,7 +5,7 @@
 ### Download links
 
 * **Latest master VSIX**: [VisualFSharpOpenSource.vsix](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/VisualFSharpOpenSource.vsix) (See install steps below)
-* **.NET 4.0 release ZIP**: [bin.zip](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/*zip*/bin.zip)
+* **.NET Framework 4.0 release ZIP**: [bin.zip](https://ci2.dot.net/job/Microsoft_visualfsharp/job/master/job/release_ci_part1_windows_nt/lastSuccessfulBuild/artifact/release/net40/bin/*zip*/bin.zip)
 (Contains *fsc.exe*, *fsi.exe*)
 
 ### To get a CI build from Jenkins
