@@ -1,3 +1,7 @@
+# There is not a current way to get a CI build
+
+This document is still here for historical reasons, should the ability to get CI builds be restored.
+
 ## Getting CI Builds
 
 > Note that the CI builds require disabling Strong Name validation (requires administrator privileges). See [Using Nightly Releases of the Visual F# Tools](https://github.com/Microsoft/visualfsharp/wiki/Using-Nightly-Releases-of-the-Visual-F%23-Tools) for information on using auto-updating, signed nightly releases.
