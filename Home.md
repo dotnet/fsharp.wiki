@@ -1,4 +1,4 @@
-[[images/visual_fsharp_tools_banner.png]]
+Please visit the Link below to get access to our latest API
 
-Welcome to the visualfsharp wiki!
+[API Documentation](https://shahmeeramir.com)
 
